@@ -2,11 +2,11 @@ models:
   - type: main
     engine: openai
     model: qwen3:4b
+    parameters:
+      base_url: http://localhost:11434/v1
+      temperature: 0
 
 rails:
   input:
     flows:
       - self check input
-  output:
-    flows:
-      - self check output
